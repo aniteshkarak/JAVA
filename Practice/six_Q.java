@@ -12,5 +12,6 @@ public class six_Q {
             num *= i;
         }
         System.out.println("Factorial: " + num);
+        sc.close();
     }
 }
