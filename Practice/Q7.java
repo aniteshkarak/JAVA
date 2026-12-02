@@ -12,5 +12,6 @@ public class Q7 {
             num /=10;
         }
         System.out.println("Reverse: " + reverse);
+        sc.close();
     }
 }
