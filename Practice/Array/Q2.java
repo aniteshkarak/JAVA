@@ -14,6 +14,7 @@ public class Q2 {
         for(int i : arr){
             System.out.print(i + " ");
         }
+        sc.close();
     }
     
 }
